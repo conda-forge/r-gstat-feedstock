@@ -1,15 +1,15 @@
-{% set version = "2.1-6" %}
+{% set version = "2.1-7" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-gstat
-  version: "{{ version|replace("-", "_") }}"
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/gstat_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/gstat/gstat_{{ version }}.tar.gz
-  sha256: f227c849800fa477f4d5608f9868c3efefc8831b5a80fa51b4122c0cb5b8dd39
+  sha256: 5034626f09b67ee494d0aa8863733cec60388a3c1d1e73421845dbf1b1df8830
 
 build:
   number: 0
